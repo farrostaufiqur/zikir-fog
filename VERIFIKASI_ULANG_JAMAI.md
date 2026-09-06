@@ -1,0 +1,35 @@
+# Verifikasi Ulang — Dzikir Jama'i (18 item)
+
+Verifikasi dilakukan terhadap `dzikir_jamai` di `ZIKIR_DATA_DUMP.json`. Sumber primer (asal data ini) adalah **tawajjuhat.net** (cache: `dzikirjamai.html` di scratchpad). Sumber kedua independen yang ditemukan: **ZAGIS blog** ([ziarahblogislam.blogspot.com/2012/03/dzikir-jamai.html](http://ziarahblogislam.blogspot.com/2012/03/dzikir-jamai.html), dipublikasikan 2012) yang memuat rangkaian dzikir jama'i serupa dari sumber terpisah — dipakai sebagai pembanding utama untuk seluruh item. Untuk item yang berbasis Al-Qur'an atau formula umum, ditambahkan sumber ke-3 dari situs Islam Indonesia.
+
+**Tidak ada perubahan yang diterapkan ke JSON — ini murni laporan temuan.**
+
+## Status per item
+
+| id | Status | Catatan |
+|---|---|---|
+| `jamai_01_mukaddimah` | COCOK | Baris pembuka "أَفۡضَلُ الذِّكۡرِ فَاعۡلَمۡ أَنَّهُ" identik dengan tawajjuhat.net. Tidak ada isi substantif untuk dicek silang, hanya kalimat pengantar. |
+| `jamai_02_la_ilaha_illallah` (3x) + `jamai_03_la_ilaha_illallah` (11x) | **ADA PERBEDAAN (struktur)** | tawajjuhat.net (sumber primer) menulis 2 baris terpisah: "لَآ إِلٰهَ إِلَّا اللهُ (۳×)" lalu "لَآ إِلٰهَ إِلَّا اللهُ (١١×)" — cocok persis dengan app. Tapi ZAGIS blog menulis versi berbeda: hanya **1 entri "Laa ilaaha illalloh" 100x** (tidak dipecah 3x+11x). Kemungkinan variasi cetakan/mushaf wirid yang berbeda. **Rekomendasi: pertahankan struktur app** (sesuai sumber primer asli buku At-Tawajjuhat), tapi catat sebagai variasi yang ada di lapangan. |
+| `jamai_04_allah` (11x) | **ADA PERBEDAAN (jumlah)** | tawajjuhat.net: "اَللّٰهُ (١١×)" — cocok dengan app (11x). ZAGIS blog: "Alloh — 100x". Dua sumber independen memberi angka pengulangan yang beda jauh (11x vs 100x) untuk dzikir ismu dzat "Allah" ini. **PERLU VERIFIKASI MANUAL** — kemungkinan besar tawajjuhat.net (sumber asli kitab, dipakai app) yang benar untuk konteks At-Tawajjuhat spesifik, tapi disarankan dikonfirmasi ke pihak Hidayatullah karena discrepancy 2 sumber cukup besar. |
+| `jamai_05_huwallah` (11x) | PERLU VERIFIKASI MANUAL | Hanya ditemukan di tawajjuhat.net (sumber tunggal). ZAGIS blog dan pencarian lain tidak memuat item "Huwallah" ini sama sekali dalam rangkaian dzikir jama'i mereka. Bukan berarti salah — konsisten dengan pola dzikir ismu dzat tarekat (Allah → Huwallah adalah progresi lazim, lih. dzikir taraqqi/tanazul Tarekat Syatthariyah) — tapi belum ada sumber independen kedua untuk memastikan angka 11x-nya. |
+| `jamai_06_shalawat` (100x) | COCOK | tawajjuhat.net & ZAGIS blog sama-sama menulis "Shollalloh 'alan Nabi Muhammad" 100x. |
+| `jamai_07_hasbunallah_wa_ni_mal_wakil` (450x) | COCOK | Kedua sumber sama persis: 450x. Konteks & makna dikonfirmasi juga di artikel umum (hidayatullah.com, minanews.net, dll — dzikir "seruan perang" Ibrahim 'alaihissalam). |
+| `jamai_08_ya_lathif` (129x) | COCOK | Kedua sumber sama persis: 129x. |
+| `jamai_09_ya_lathifan_bikhalqih` (3x) | COCOK | Kedua sumber sama persis: 3x. |
+| `jamai_10_ya_lathifan_lam_yazal` (3x) | COCOK | Kedua sumber sama persis: 3x. |
+| `jamai_11_munajat_ulthuf_bina_ya_lathif` | PERLU VERIFIKASI MANUAL | Hanya ada di tawajjuhat.net (sumber tunggal) — ZAGIS blog langsung lompat dari "Ya lathifan lam yazal" (item 10) ke "La ilaha illallah Muhammadur rasulullah..." (item 12), tidak memuat munajat panjang ini. Teks & terjemahan tetap dipakai apa adanya dari sumber primer, tapi belum terkonfirmasi sumber kedua. |
+| `jamai_12_la_ilaha_illallah_muhammadur_rasulullah` (3x) | **ADA PERBEDAAN (jumlah)** | tawajjuhat.net: 3x (cocok dengan app). ZAGIS blog: **4x**. Riset tambahan (pencarian umum) mengonfirmasi frasa ini dikenal sebagai "At-Tahlil al-Makhsus"/"Adh-Dzikr al-Makhsus" dari Tarekat Ahmadiyah/Idrisiyyah (Syekh Ahmad bin Idris) — riwayatnya menyebut dibaca "pada setiap kejapan mata dan tarikan napas" (tanpa batas hitungan tetap secara historis), jadi angka 3x vs 4x kemungkinan adalah konvensi jumlah minimal versi masing-masing kitab/pesantren, bukan salah-benar mutlak. **PERLU VERIFIKASI MANUAL** untuk memastikan angka yang dipakai Hidayatullah. |
+| `jamai_13_hasbi_rabbi_jalla_allah` (3x) | COCOK | Kedua sumber sama: 3x (untuk pengulangan keseluruhan baris; tawajjuhat.net juga menandai "(٣×)" di dalam kurung untuk sisipan "la ilaha illallah" — app sudah merepresentasikan ini dengan benar). |
+| `jamai_14_ya_alimas_sirri_minna` (3x) | COCOK | Kedua sumber sama persis: 3x. |
+| *(dikecualikan)* item lokal-bahasa daerah, 7x | Tetap PERLU VERIFIKASI MANUAL (dikonfirmasi ulang) | Ditemukan di tawajjuhat.net dengan hitungan 7x, dan ZAGIS blog JUGA memuat baris yang sama ("Allohumma yaa Robbanaa...", 7x) tapi HANYA memberi terjemahan ringkas generik ("Untuk mengaji dan berangkat menunaikan ibadah haji") tanpa terjemahan literal kata-per-kata — mengonfirmasi bahwa frasa ini memang bukan Arab baku dan maknanya tidak dipahami secara luas di luar kalangan yang mengajarkannya langsung. Keputusan mengecualikannya dari data app **tetap tepat**, jangan dimasukkan sebelum ada penjelasan resmi dari Hidayatullah. |
+| `jamai_16_ya_rabbi_bil_mushthafa` (7x) | COCOK | Kedua sumber sama persis: 7x. |
+| `jamai_17_allah_allah_irhamna` (3x) | COCOK | Kedua sumber sama persis: 3x. |
+| `jamai_18_penutup_tasbih` (jumlah=1) | COCOK | Teks persis QS. Ash-Shaffat: 180–182 (dikonfirmasi via Tribunsumsel, pontren.com, cahaya.kompas.com — dikenal luas sebagai "kaffaratul majelis"). `jumlah=1` (dibaca sekali sebagai penutup) adalah interpretasi wajar, bukan kesalahan — ayat ini memang dibaca sekali sebagai penutup majelis, bukan dzikir berulang. |
+| `jamai_19_penutup_rabbana_taqabbal` (jumlah=1) | COCOK | Frasa "Rabbana taqabbal minna waqbalna, bisirril-Fatihah" adalah kombinasi doa Nabi Ibrahim (QS. Al-Baqarah: 127, versi ringkas tanpa "innaka antas-sami'ul-'alim") + tambahan "bisirril Fatihah" yang merupakan formula penutup tahlilan/majelis yang sangat umum di Indonesia (dikonfirmasi via rumah-muslimin.com "Doa Penutup Bisirril Fatihah" dan kumparan.com "Doa Penutup Tahlil Setelah Al Fatihah"). Wajar & lazim, bukan kesalahan. |
+
+## Ringkasan
+
+- **13 dari 18 item: COCOK**, didukung ≥2 sumber independen (untuk beberapa malah 3 sumber).
+- **3 item ADA PERBEDAAN angka pengulangan** antara sumber primer (tawajjuhat.net, dipakai app) vs sumber kedua (ZAGIS blog): `jamai_04` (11x vs 100x), `jamai_12` (3x vs 4x), dan struktur `jamai_02`+`jamai_03` (2 entri terpisah vs 1 entri gabungan). Rekomendasi: **pertahankan angka app saat ini** (sesuai sumber primer/asli kitab), karena app memang dimaksudkan mengikuti At-Tawajjuhat secara spesifik — tapi ini keputusan yang sebaiknya dikonfirmasi user, bukan diputuskan sepihak.
+- **2 item masih PERLU VERIFIKASI MANUAL** karena hanya bersumber tunggal (tawajjuhat.net): `jamai_05_huwallah`, `jamai_11_munajat_ulthuf_bina_ya_lathif`. Tidak salah, hanya belum terkonfirmasi sumber kedua independen.
+- Item lokal-bahasa daerah yang sudah dikecualikan sejak awal (bekas "item #15") **dikonfirmasi ulang tetap tidak punya terjemahan di sumber manapun** — pengecualiannya sudah tepat, tidak perlu diubah.

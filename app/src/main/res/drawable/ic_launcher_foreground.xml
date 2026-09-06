@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bulan sabit sederhana sebagai ikon zikir -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 C40,30 29,41 29,55 C29,69 40,80 54,80 C60,80 65,78 69,74 C60,73 53,64 53,55 C53,46 60,37 69,36 C65,32 60,30 54,30 Z" />
+</vector>
