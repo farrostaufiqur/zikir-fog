@@ -3,9 +3,55 @@ package info.smaalbayan.zikir.data
 /**
  * Dzikir Qiyamullail/Tahajud (At-Tawajjuhat, Bagian 4), termasuk Hizb al-Sakran &
  * Hizb al-Akbar (dipecah per segmen). Sumber kebenaran: ZIKIR_DATA_DUMP.json;
- * lihat VERIFIKASI_ULANG_QIYAMULLAIL.md.
+ * lihat VERIFIKASI_ULANG_QIYAMULLAIL.md. Item ber-id `qiyam_tmb_*` = tambahan dari sumber
+ * lain (Hishnul Muslim & Kutubus-Sittah), lihat SUMBER_TAMBAHAN.md.
  */
 internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
+        ZikirItem(
+            id = "qiyam_tmb_01_doa_bangun_malam",
+            judul = "Do'a Bangun di Malam Hari",
+            arab = "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، الْحَمْدُ لِلَّهِ، وَسُبْحَانَ اللَّهِ، وَلَا إِلَٰهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ، رَبِّ اغْفِرْ لِي",
+            latin = "La ilaha illallahu wahdahu la syarika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli syai'in qadir. Alhamdulillah, wa subhanallah, wa la ilaha illallah, wallahu akbar, wa la haula wa la quwwata illa billahil-'aliyyil-'azhim. Rabbighfir li.",
+            indo = "Tiada Tuhan selain Allah semata, tiada sekutu bagi-Nya, milik-Nya kerajaan dan segala puji, dan Dia Mahakuasa atas segala sesuatu. Segala puji bagi Allah, Mahasuci Allah, tiada Tuhan selain Allah, Allah Mahabesar, dan tiada daya serta kekuatan kecuali dengan (pertolongan) Allah Yang Mahatinggi lagi Mahaagung. Ya Tuhanku, ampunilah aku.",
+            jumlah = 1,
+            sumber = "HR. Bukhari no. 1154 — dari 'Ubadah bin Ash-Shamit; barangsiapa membacanya saat terbangun di malam hari lalu berdoa, doanya dikabulkan.",
+        ),
+        ZikirItem(
+            id = "qiyam_tmb_04_ali_imran_190_194",
+            judul = "Sepuluh Ayat Terakhir Ali 'Imran (190–194)",
+            arab = "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ ﴿١٩٠﴾ الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ ﴿١٩١﴾ رَبَّنَا إِنَّكَ مَنْ تُدْخِلِ النَّارَ فَقَدْ أَخْزَيْتَهُ ۖ وَمَا لِلظَّالِمِينَ مِنْ أَنْصَارٍ ﴿١٩٢﴾ رَبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي لِلْإِيمَانِ أَنْ آمِنُوا بِرَبِّكُمْ فَآمَنَّا ۚ رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ ﴿١٩٣﴾ رَبَّنَا وَآتِنَا مَا وَعَدْتَنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيَامَةِ ۗ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ ﴿١٩٤﴾",
+            latin = "Inna fi khalqis-samawati wal-ardhi wakhtilafil-laili wan-nahari la'ayatil li'ulil-albab. Alladzina yadzkurunallaha qiyaman wa qu'udan wa 'ala junubihim wa yatafakkaruna fi khalqis-samawati wal-ardh, rabbana ma khalaqta hadza bathila, subhanaka faqina 'adzaban-nar. Rabbana innaka man tudkhilin-nara faqad akhzaitah, wa ma lizh-zhalimina min anshar. Rabbana innana sami'na munadiyay yunadi lil-imani an aminu birabbikum fa amanna, rabbana faghfir lana dzunubana wa kaffir 'anna sayyi'atina wa tawaffana ma'al-abrar. Rabbana wa atina ma wa'adtana 'ala rusulika wa la tukhzina yaumal-qiyamah, innaka la tukhliful-mi'ad.",
+            indo = "Sesungguhnya dalam penciptaan langit dan bumi, dan pergantian malam dan siang, terdapat tanda-tanda (kebesaran Allah) bagi orang yang berakal, (yaitu) orang-orang yang mengingat Allah sambil berdiri, duduk, atau dalam keadaan berbaring, dan mereka memikirkan tentang penciptaan langit dan bumi (seraya berkata), \"Ya Tuhan kami, tidaklah Engkau menciptakan semua ini sia-sia. Mahasuci Engkau, lindungilah kami dari azab neraka. Ya Tuhan kami, sesungguhnya orang yang Engkau masukkan ke dalam neraka, maka sungguh Engkau telah menghinakannya, dan tidak ada seorang penolong pun bagi orang yang zalim. Ya Tuhan kami, sesungguhnya kami mendengar orang yang menyeru kepada iman, (yaitu), \"Berimanlah kamu kepada Tuhanmu,\" maka kami pun beriman. Ya Tuhan kami, ampunilah dosa-dosa kami dan hapuskanlah kesalahan-kesalahan kami, dan matikanlah kami beserta orang-orang yang berbakti. Ya Tuhan kami, berilah kami apa yang telah Engkau janjikan kepada kami melalui rasul-rasul-Mu, dan janganlah Engkau hinakan kami pada hari Kiamat. Sungguh, Engkau tidak pernah mengingkari janji.\"",
+            jumlah = 1,
+            sumber = "QS. Ali 'Imran 190–194. HR. Bukhari no. 4569 & Muslim no. 763 — dari Ibnu Abbas; dibaca Nabi ﷺ begitu bangun untuk shalat malam, sebelum berwudhu.",
+        ),
+        ZikirItem(
+            id = "qiyam_tmb_02_iftitah_rabba_jibril",
+            judul = "Do'a Iftitah Tahajud (Rabba Jibrila wa Mika'il)",
+            arab = "اللَّهُمَّ رَبَّ جِبْرِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ، اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَىٰ صِرَاطٍ مُسْتَقِيمٍ",
+            latin = "Allahumma rabba Jibrila wa Mika'ila wa Israfil, fathiras-samawati wal-ardh, 'alimal-ghaibi wasy-syahadah, anta tahkumu baina 'ibadika fima kanu fihi yakhtalifun, ihdini limakhtulifa fihi minal-haqqi bi-idznik, innaka tahdi man tasya'u ila shirathim mustaqim.",
+            indo = "Ya Allah, Tuhan Jibril, Mikail, dan Israfil, Pencipta langit dan bumi, Yang Mengetahui yang gaib dan yang nyata. Engkaulah yang memutuskan di antara hamba-hamba-Mu tentang apa yang mereka perselisihkan. Tunjukilah aku kepada kebenaran dalam perkara yang diperselisihkan dengan izin-Mu. Sesungguhnya Engkau memberi petunjuk kepada siapa yang Engkau kehendaki menuju jalan yang lurus.",
+            jumlah = 1,
+            sumber = "HR. Muslim no. 770 — dari 'Aisyah; do'a pembuka shalat malam Nabi ﷺ.",
+        ),
+        ZikirItem(
+            id = "qiyam_tmb_03_lakal_hamdu_qayyimus_samawat",
+            judul = "Do'a Tahajud (Allahumma lakal-hamdu anta qayyimus-samawat)",
+            arab = "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ مَلِكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَلِقَاؤُكَ حَقٌّ، وَقَوْلُكَ حَقٌّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَقٌّ، وَالسَّاعَةُ حَقٌّ. اللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، وَإِلَيْكَ حَاكَمْتُ، فَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَٰهَ إِلَّا أَنْتَ",
+            latin = "Allahumma lakal-hamdu anta qayyimus-samawati wal-ardhi wa man fihinn, wa lakal-hamdu anta nurus-samawati wal-ardhi wa man fihinn, wa lakal-hamdu anta malikus-samawati wal-ardhi wa man fihinn, wa lakal-hamdu antal-haqq, wa wa'dukal-haqq, wa liqa'uka haqq, wa qauluka haqq, wal-jannatu haqq, wan-naru haqq, wan-nabiyyuna haqq, wa Muhammadun shallallahu 'alaihi wa sallama haqq, was-sa'atu haqq. Allahumma laka aslamtu, wa bika amantu, wa 'alaika tawakkaltu, wa ilaika anabtu, wa bika khashamtu, wa ilaika hakamtu, faghfir li ma qaddamtu wa ma akhkhartu, wa ma asrartu wa ma a'lantu, antal-muqaddimu wa antal-mu'akhkhir, la ilaha illa anta.",
+            indo = "Ya Allah, bagi-Mu segala puji, Engkaulah pengatur langit dan bumi serta segala isinya. Bagi-Mu segala puji, Engkaulah cahaya langit dan bumi serta segala isinya. Bagi-Mu segala puji, Engkaulah Raja langit dan bumi serta segala isinya. Bagi-Mu segala puji, Engkaulah Yang Mahabenar, janji-Mu benar, perjumpaan dengan-Mu benar, firman-Mu benar, surga itu benar, neraka itu benar, para nabi itu benar, Muhammad ﷺ itu benar, dan hari kiamat itu benar. Ya Allah, kepada-Mu aku berserah diri, kepada-Mu aku beriman, kepada-Mu aku bertawakal, kepada-Mu aku kembali, karena-Mu aku berjuang, dan kepada-Mu aku berhukum. Maka ampunilah dosaku yang telah lalu dan yang akan datang, yang aku sembunyikan dan yang aku tampakkan. Engkaulah Yang Mahaawal dan Yang Mahaakhir, tiada Tuhan selain Engkau.",
+            jumlah = 1,
+            sumber = "HR. Bukhari no. 1120 & Muslim no. 769 — dari Ibnu Abbas; dibaca Nabi ﷺ ketika bangun untuk tahajud.",
+        ),
+        ZikirItem(
+            id = "qiyam_tmb_05_ya_muqallibal_qulub",
+            judul = "Ya Muqallibal-Qulub",
+            arab = "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ",
+            latin = "Ya muqallibal-qulubi tsabbit qalbi 'ala dinik.",
+            indo = "Wahai Yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu.",
+            jumlah = 7,
+            sumber = "HR. Tirmidzi no. 2140 & Ahmad — dari Anas bin Malik; do'a yang paling sering diucapkan Nabi ﷺ.",
+        ),
         ZikirItem(
             id = "qiyam_37a_tarhim_irhamna",
             judul = "Do'a Pembuka Qiyamullail: Ya Arhamar-Rahimin",
@@ -13,6 +59,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Ya arhamar-rahimina irhamna",
             indo = "Wahai Yang Maha Penyayang di antara para penyayang, sayangilah kami",
             jumlah = 3,
+            sumber = "Munajat pembuka qiyamullail dalam At-Tawajjuhat (Hidayatullah). Belum ditemukan riwayat marfu' dengan lafal ini; seruan \"ya arhamar-rahimin\" sendiri dipakai dalam do'a Qur'ani (QS. Al-A'raf 151, Yusuf 92).",
         ),
         ZikirItem(
             id = "qiyam_37b_tarhim_lanjutan",
@@ -21,6 +68,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "wa 'afina wa'fu 'anna, wa 'ala tha'atika wa syukrika a'inna, wa 'alal-islami wal-imanil-kamilaini jam'an tawaffana wa anta radhin 'anna, ya hayyu ya qayyumu birahmatikal-wasi'ati bijahi sayyidina Muhammadin shallallahu 'alaihi wa sallam",
             indo = "selamatkanlah kami dan maafkanlah kami, bantulah kami dalam menaati dan mensyukuri-Mu, dan wafatkanlah kami di atas Islam dan iman yang sempurna sedangkan Engkau ridha kepada kami, wahai Yang Maha Hidup, Yang terus-menerus mengurus (makhluk-Nya), dengan rahmat-Mu yang luas, dengan kemuliaan junjungan kami Muhammad shallallahu 'alaihi wa sallam.",
             jumlah = null,
+            sumber = "Lanjutan munajat pembuka At-Tawajjuhat. Belum ditemukan riwayat marfu' dengan lafal ini.",
         ),
         ZikirItem(
             id = "qiyam_37c_takbir",
@@ -29,6 +77,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Allahu akbar",
             indo = "Allah Mahabesar.",
             jumlah = 10,
+            sumber = "Lafal takbir adalah dzikir yang diajarkan Nabi ﷺ (HR. Bukhari no. 6403). Bilangan 10x di sini: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
         ZikirItem(
             id = "qiyam_37d_tahmid",
@@ -37,6 +86,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Al-hamdulillah",
             indo = "Segala puji bagi Allah.",
             jumlah = 10,
+            sumber = "Lafal tahmid adalah dzikir yang diajarkan Nabi ﷺ (HR. Muslim no. 2695). Bilangan 10x di sini: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
         ZikirItem(
             id = "qiyam_37e_tahlil",
@@ -45,6 +95,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "La ilaha illallah",
             indo = "Tiada Tuhan selain Allah.",
             jumlah = 10,
+            sumber = "Lafal tahlil adalah dzikir paling utama menurut Nabi ﷺ (HR. Tirmidzi no. 3383). Bilangan 10x di sini: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
         ZikirItem(
             id = "qiyam_37f_istighfar",
@@ -53,6 +104,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Astaghfirullah",
             indo = "Aku memohon ampun kepada Allah.",
             jumlah = 10,
+            sumber = "Lafal istighfar yang dibaca Nabi ﷺ setiap hari (HR. Bukhari no. 6307). Bilangan 10x di sini: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
         ZikirItem(
             id = "qiyam_37g_doa_ampun_petunjuk_rezeki",
@@ -61,6 +113,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Allahummaghfirli wahdini warzuqni",
             indo = "Ya Allah, ampunilah aku, berilah aku petunjuk, dan berilah aku rezeki.",
             jumlah = 10,
+            sumber = "HR. Muslim no. 2697 — dari Thariq bin Asyyam; Nabi ﷺ mengajarkan \"Allahummaghfir li warhamni wahdini wa 'afini warzuqni\". Bilangan 10x di sini: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
         ZikirItem(
             id = "qiyam_37h_doa_perlindungan_kesempitan",
@@ -69,6 +122,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Allahumma inni a'udzu bika min dhiqid-dunya wa dhiqil-qiyamah",
             indo = "Ya Allah, aku berlindung kepada-Mu dari kesempitan dunia dan kesempitan hari kiamat.",
             jumlah = 10,
+            sumber = "Lafal do'a dalam At-Tawajjuhat; belum ditemukan riwayat marfu' dengan lafal ini. Maknanya sejalan dengan do'a Nabi ﷺ berlindung dari kesulitan dunia dan akhirat (HR. Bukhari no. 6347).",
         ),
         ZikirItem(
             id = "qiyam_38_bacaan_sujud_qiyamullail",
@@ -77,6 +131,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Allahummaj'al fi qalbi nuran wa fi sam'i nuran wa fi bashari nuran wa 'an fauqi nuran wa tahti nuran waj'alni nura.",
             indo = "Ya Allah, jadikanlah cahaya di hatiku, di pendengaranku, di penglihatanku, di atasku, di bawahku, dan jadikanlah aku cahaya.",
             jumlah = null,
+            sumber = "HR. Bukhari no. 6316 & Muslim no. 763 — dari Ibnu Abbas; do'a Nabi ﷺ dalam shalat malam.",
         ),
         ZikirItem(
             id = "qiyam_39a_subhanal_malikil_quddus",
@@ -85,6 +140,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Subhanal-malikil-quddus",
             indo = "Mahasuci Raja Yang Mahasuci",
             jumlah = 3,
+            sumber = "HR. Abu Dawud no. 1430 & An-Nasa'i no. 1699 — dibaca 3x setelah salam witir, yang ketiga dengan suara dipanjangkan.",
         ),
         ZikirItem(
             id = "qiyam_39b_subbuhun_quddusun",
@@ -93,6 +149,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Subbuhun quddusun rabbuna wa rabbul-mala'ikati war-ruh",
             indo = "Mahasuci, Mahasuci, Tuhan kami dan Tuhan para malaikat dan ruh (Jibril)",
             jumlah = 3,
+            sumber = "HR. Muslim no. 487 — dari 'Aisyah; dibaca Nabi ﷺ dalam ruku' dan sujud.",
         ),
         ZikirItem(
             id = "qiyam_39c_doa_uhshi_tsanaan",
@@ -101,14 +158,16 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Allahumma inni a'udzu biridhaka min sakhathika, wa a'udzu bimu'afatika min 'uqubatika, wa a'udzu bika minka, la uhshi tsana'an 'alaika anta kama atsnaita 'ala nafsik",
             indo = "Ya Allah, aku berlindung dengan keridhaan-Mu dari kemurkaan-Mu, dan aku berlindung dengan pengampunan-Mu dari hukuman-Mu, dan aku berlindung kepada-Mu dari (siksa)-Mu, aku tidak mampu menghitung pujian atas-Mu, Engkau seperti yang Engkau puji atas diri-Mu sendiri",
             jumlah = null,
+            sumber = "HR. Muslim no. 486 — dari 'Aisyah; dibaca Nabi ﷺ dalam sujud.",
         ),
         ZikirItem(
             id = "qiyam_40a_masyaallah_la_quwwata",
             judul = "Masya Allah La Quwwata Illa Billah",
             arab = "مَاشَآءَ اللهُ لَا قُوَّةَ إِلَّا بِاللهِ",
             latin = null,
-            indo = "Apa yang Allah kehendaki (pasti terjadi), tiada kekuatan kecuali dengan (pertolongan) Allah. (Setelah ini dibaca lagi: Hasbunallahu wa ni'mal wakil 450x — sama dengan Dzikir Jama'i #7; Ya Lathif 129x — sama dengan Dzikir Jama'i #8; dilanjutkan item 9 & 10 Dzikir Jama'i (Ya Lathifan bikhalqih, Ya Lathifan lam yazal). Lihat kategori Dzikir Jama'i untuk teksnya, tidak diduplikasi di sini.)",
+            indo = "Apa yang Allah kehendaki (pasti terjadi), tiada kekuatan kecuali dengan (pertolongan) Allah.",
             jumlah = 11,
+            sumber = "QS. Al-Kahf 39. Bilangan 11x di sini: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
         ZikirItem(
             id = "qiyam_40b_istighfar_tujuhpuluh",
@@ -117,6 +176,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Astaghfirullah",
             indo = "Aku memohon ampun kepada Allah (Dilanjutkan Sayyidul Istighfar versi ringkas 3x — teks ringkasnya belum ditemukan di sumber, PERLU VERIFIKASI MANUAL; sementara bisa memakai versi lengkap Sayyidul Istighfar di kategori Zikir Pagi/Petang.)",
             jumlah = 70,
+            sumber = "HR. Bukhari no. 6307 — Nabi ﷺ beristighfar lebih dari 70x dalam sehari. Penetapan 70x sebagai wirid qiyamullail: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
         ZikirItem(
             id = "qiyam_40c_rabbisyrah_wahlul_uqdatan",
@@ -125,6 +185,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Rabbisyrah li shadri wa yassir li amri wahlul 'uqdatam mil-lisani yafqahu qauli",
             indo = "Ya Tuhanku, lapangkanlah dadaku, mudahkanlah urusanku, dan lepaskanlah kekakuan dari lisanku agar mereka memahami perkataanku (doa Nabi Musa, QS. Thaha 25-28)",
             jumlah = 3,
+            sumber = "QS. Thaha 25–28 — do'a Nabi Musa 'alaihis-salam. Bilangan 3x di sini: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
         ZikirItem(
             id = "qiyam_40d_ya_fattahu_ya_alim",
@@ -133,6 +194,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Ya Fattahu ya 'Alim, iftah lana futuhal-'ilmi futuhal-'amali futuhal-barakat",
             indo = "Wahai Yang Maha Membuka (pintu rezeki/kebaikan), Yang Maha Mengetahui, bukakanlah bagi kami pintu-pintu ilmu, pintu-pintu amal, dan pintu-pintu keberkahan",
             jumlah = 11,
+            sumber = "Wirid asma dalam At-Tawajjuhat. Bukan riwayat dari Nabi ﷺ.",
         ),
         ZikirItem(
             id = "qiyam_40e_rabbana_jamiun_nas",
@@ -141,6 +203,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Rabbana innaka jami'un-nasi liyaumil la raiba fih, innallaha la yukhliful-mi'ad",
             indo = "Ya Tuhan kami, sesungguhnya Engkau mengumpulkan manusia pada hari yang tidak diragukan lagi, sesungguhnya Allah tidak akan menyalahi janji",
             jumlah = 7,
+            sumber = "QS. Ali 'Imran 9. Bilangan 7x di sini: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
         ZikirItem(
             id = "qiyam_40f_rabbana_iftah_bainana",
@@ -149,6 +212,7 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Rabbanaftah bainana wa baina qaumina bil-haqqi wa anta khairul-fatihin",
             indo = "Ya Tuhan kami, bukalah (putuskanlah) antara kami dan kaum kami dengan kebenaran, dan Engkaulah sebaik-baik pemberi keputusan",
             jumlah = 7,
+            sumber = "QS. Al-A'raf 89 — do'a Nabi Syu'aib 'alaihis-salam. Bilangan 7x di sini: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
         ZikirItem(
             id = "qiyam_40g_allahummaghfir_li_qaumi",
@@ -157,117 +221,6 @@ internal val qiyamullailTahajudItems: List<ZikirItem> = listOf(
             latin = "Allahummaghfir li qaumi fa innahum la ya'lamun.",
             indo = "Ya Allah, ampunilah kaumku, karena sesungguhnya mereka tidak mengetahui.",
             jumlah = 7,
-        ),
-        ZikirItem(
-            id = "qiyam_41_seg01_hizb_al_sakran",
-            judul = "Hizb al-Sakran (1/4)",
-            arab = "(Al-Fatihah dibaca 3x, lalu Ayat Kursi) اللَّهُمَّ إِنِّي احْتَطْتُ بِدَرْبِ اللهِ طُولُهُ مَا شَاءَ اللهُ قُفْلُهُ لَا إِلَٰهَ إِلَّا اللهُ بَابُهُ مُحَمَّدٌ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ أَحَاطَ بِنَا مِنْ بِسْمِ اللهِ الرَّحْمَٰنِ الرَّحِيمِ [+ Al-Fatihah]",
-            latin = null,
-            indo = "Ya Allah, sesungguhnya aku berlindung dengan jalan Allah, yang panjangnya sekehendak Allah, kuncinya \"la ilaha illallah\", pintunya \"Muhammad utusan Allah shallallahu 'alaihi wa alihi wa sallam\", (jalan itu) melingkupi kami mulai dari \"Bismillahirrahmanirrahim\" (lalu membaca Al-Fatihah, 3x), lalu Ayat Kursi.",
-            jumlah = null,
-        ),
-        ZikirItem(
-            id = "qiyam_41_seg02_hizb_al_sakran",
-            judul = "Hizb al-Sakran (2/4)",
-            arab = "بِنَا اسْتَدَارَتْ كَمَا اسْتَدَارَتِ الْمَلَائِكَةُ بِمَدِينَةِ الرَّسُولِ بِلَا خَنْدَقٍ وَلَا سُورٍ مِنْ كُلِّ قَدَرٍ مَقْدُورٍ وَحَذَرٍ مَحْذُورٍ وَمِنْ جَمِيعِ الشُّرُورِ",
-            latin = null,
-            indo = "Dengan (perlindungan) ini kami dikelilingi sebagaimana para malaikat mengelilingi kota Rasulullah, tanpa parit dan tanpa tembok, dari segala takdir yang ditetapkan dan bahaya yang diwaspadai, dan dari segala kejahatan.",
-            jumlah = null,
-        ),
-        ZikirItem(
-            id = "qiyam_41_seg03_hizb_al_sakran",
-            judul = "Hizb al-Sakran (3/4)",
-            arab = "(3x) تَتَرَّسْنَا بِاللهِ مِنْ عَدُوِّي وَعَدُوِّ اللهِ، مِنْ سَاقِ عَرْشِ اللهِ إِلَى قَاعِ أَرْضِ اللهِ، صُنْعَتُهُ لَا تَنْقَطِعُ بِأَلْفِ أَلْفِ أَلْفِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَلِيِّ الْعَظِيمِ، عَزِيمَتُهُ لَا تَنْشَقُّ بِأَلْفِ أَلْفِ أَلْفِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَلِيِّ الْعَظِيمِ",
-            latin = null,
-            indo = "Kami berlindung dengan Allah (3x) dari musuhku dan musuh Allah, dari bawah 'Arsy Allah hingga dasar bumi-Nya; perlindungan buatan-Nya tidak akan putus walau seribu-ribu-ribu kali diucapkan \"la hawla wala quwwata illa billahil-'aliyyil-'azhim\", dan ketetapan-Nya tidak akan retak walau seribu-ribu-ribu kali diucapkan kalimat yang sama.",
-            jumlah = 3,
-        ),
-        ZikirItem(
-            id = "qiyam_41_seg04_hizb_al_sakran",
-            judul = "Hizb al-Sakran (4/4)",
-            arab = "اللَّهُمَّ إِنْ أَحَدٌ أَرَادَنِي وَأَبِي وَمَنْ تَحْتَ حَوْزَتِي بِسُوءٍ مِنَ الْجِنِّ وَالْإِنْسِ وَالْوُحُوشِ مِنْ بَشَرٍ أَوْ شَيْطَانٍ أَوْ وَسْوَاسٍ فَارْدُدْهُمْ فِي انْتِكَاسٍ وَقُلُوبَهُمْ فِي وَسْوَاسٍ وَأَيْدِيَهُمْ فِي إِفْلَاسٍ وَأَوْبِقْهُمْ مِنَ الرِّجْلِ إِلَى الرَّأْسِ لَا سَهْلَ يَجْدَعُ وَلَا جَبَلَ يَقْطَعُ بِأَلْفِ أَلْفِ أَلْفِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَلِيِّ الْعَظِيمِ، وَصَلَّى اللهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ",
-            latin = null,
-            indo = "Ya Allah, jika ada seseorang yang menginginkan keburukan atas diriku, ayahku, dan siapa pun dalam lindunganku — dari jin, manusia, atau binatang buas, baik berupa manusia, setan, maupun bisikan jahat — maka kembalikanlah mereka dalam kekalahan, jadikanlah hati mereka penuh keraguan, tangan mereka tak berdaya, dan binasakanlah mereka dari kaki hingga kepala; tiada dataran maupun gunung yang dapat menyelamatkan mereka, walau seribu-ribu-ribu kali diucapkan \"la hawla wala quwwata illa billahil-'aliyyil-'azhim\". Semoga Allah melimpahkan shalawat kepada junjungan kami Muhammad, keluarga, dan sahabatnya.",
-            jumlah = null,
-        ),
-        ZikirItem(
-            id = "qiyam_42_seg01_hizb_al_akbar",
-            judul = "Hizb al-Akbar (1/10)",
-            arab = "بِسْمِ اللهِ الْأَكْبَرِ وَهُوَ حِرْزٌ مَانِعٌ مِمَّا أَخَافُ وَأَحْذَرُ لَا قُدْرَةَ لِمَخْلُوقٍ مَعَ قُدْرَةِ الْخَالِقِ يُلْجِمُهُمْ بِلِجَامِ قُدْرَتِهِ أَحْمِي حَمِيسَى أَطْمِي طَمِيسَى وَكَانَ اللهُ قَوِيًّا عَزِيزًا. حٰمٰ عٓسٓقٓ حِمَايَتُنَا، كٰهٰيٰعٓصٓ كِفَايَتُنَا، فَسَيَكْفِيكَهُمُ اللهُ وَهُوَ السَّمِيعُ الْعَلِيمُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَلِيِّ الْعَظِيمِ، وَصَلَّى اللهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ تَسْلِيمًا كَثِيرًا",
-            latin = null,
-            indo = "Dengan nama Allah Yang Mahabesar, itulah benteng pelindung dari apa yang aku takutkan dan waspadai; tiada daya bagi makhluk di hadapan kekuasaan Sang Pencipta, Dia mengendalikan mereka dengan kendali kekuasaan-Nya — [frasa \"Ahmi Hamisa Athmi Thamisa\" — lihat catatan PERLU VERIFIKASI MANUAL di bawah] — dan Allah Mahakuat lagi Mahaperkasa. \"Ha Mim 'Ain Sin Qaf\" adalah perlindungan kami, \"Kaf Ha Ya 'Ain Shad\" adalah kecukupan kami, maka Allah akan mencukupkan (perlindungan) dari mereka, dan Dia Maha Mendengar lagi Maha Mengetahui. Tiada daya dan kekuatan kecuali dengan (pertolongan) Allah Yang Mahatinggi lagi Mahaagung, dan semoga Allah melimpahkan shalawat sebanyak-banyaknya kepada junjungan kami Muhammad, keluarga, dan sahabatnya.",
-            jumlah = 1,
-        ),
-        ZikirItem(
-            id = "qiyam_42_seg02_hizb_al_akbar",
-            judul = "Hizb al-Akbar (2/10)",
-            arab = "اللَّهُمَّ فَالِقَ الْحَبِّ وَالنَّوَى وَجَاعِلَ اللَّيْلِ سَكَنًا وَالشَّمْسِ وَالْقَمَرِ حُسْبَانًا، اقْضِ عَنَّا وَعَنْ مَعْهَدِنَا الدَّيْنَ وَأَغْنِنَا عَنِ الْفَقْرِ",
-            latin = null,
-            indo = "Ya Allah, Yang membelah biji dan benih, Yang menjadikan malam sebagai waktu istirahat serta matahari dan bulan sebagai perhitungan (waktu), lunasilah hutang kami dan hutang pesantren kami, dan cukupkanlah kami dari kefakiran. (Diadaptasi dari doa sahih riwayat Imam Muslim; redaksi asli hadits berbentuk tunggal \"اقض عني الدين وأغنني من الفقر\".)",
-            jumlah = null,
-        ),
-        ZikirItem(
-            id = "qiyam_42_seg03_hizb_al_akbar",
-            judul = "Hizb al-Akbar (3/10)",
-            arab = "(11x) اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ سَهِّلْ وَيَسِّرْ مَا تَعَسَّرَ",
-            latin = null,
-            indo = "Ya Allah, limpahkanlah shalawat kepada junjungan kami Muhammad, mudahkan dan permudahlah apa yang sulit. (bandingkan dengan Sholawat Taysir di halaman Shubuh, dibaca 3x — lihat bagian E7 di bawah)",
-            jumlah = 11,
-        ),
-        ZikirItem(
-            id = "qiyam_42_seg04_hizb_al_akbar",
-            judul = "Hizb al-Akbar (4/10)",
-            arab = "(3x) اللَّهُمَّ تَمِّمْ أَيَّ مَشْرُوعِ بِنَاءٍ فِي مَعْهَدِنَا مَعَ تَوْسِعَةِ بُقْعَتِنَا سَرْمَدًا إِلَى يَوْمِ الدِّينِ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ",
-            latin = null,
-            indo = "Ya Allah, sempurnakanlah proyek pembangunan apa pun di pesantren kami disertai perluasan lahan kami selama-lamanya hingga hari kiamat, dengan rahmat-Mu wahai Yang Maha Penyayang di antara para penyayang. (doa spesifik institusi/pesantren, bukan teks klasik umum)",
-            jumlah = 3,
-        ),
-        ZikirItem(
-            id = "qiyam_42_seg05_hizb_al_akbar",
-            judul = "Hizb al-Akbar (5/10)",
-            arab = "(3x) اللَّهُمَّ اكْفِنَا بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنَا بِفَضْلِكَ عَمَّنْ سِوَاكَ",
-            latin = null,
-            indo = "Ya Allah, cukupkanlah kami dengan yang halal dari-Mu sehingga terhindar dari yang haram, dan cukupkanlah kami dengan karunia-Mu sehingga tak butuh kepada selain-Mu. (hadits riwayat At-Tirmidzi, sahih/hasan)",
-            jumlah = 3,
-        ),
-        ZikirItem(
-            id = "qiyam_42_seg06_hizb_al_akbar",
-            judul = "Hizb al-Akbar (6/10)",
-            arab = "(3x) اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ",
-            latin = null,
-            indo = "Ya Allah, sesungguhnya kami berlindung kepada-Mu dari dosa dan hutang. (bagian dari doa sahih riwayat Bukhari-Muslim setelah tasyahud)",
-            jumlah = 3,
-        ),
-        ZikirItem(
-            id = "qiyam_42_seg07_hizb_al_akbar",
-            judul = "Hizb al-Akbar (7/10)",
-            arab = "(3x) اللَّهُمَّ كَمَا أَنْعَمْتَ فَزِدْ وَكَمَا زِدْتَ فَبَارِكْ وَكَمَا بَارَكْتَ فَأَدِمْ وَكَمَا أَدَمْتَ فَلَا تَسْلُبْ",
-            latin = null,
-            indo = "Ya Allah, sebagaimana Engkau telah memberi nikmat maka tambahkanlah, sebagaimana Engkau telah menambah maka berkahilah, sebagaimana Engkau telah memberkahi maka langgengkanlah, dan sebagaimana Engkau telah melanggengkan maka janganlah Engkau cabut.",
-            jumlah = 3,
-        ),
-        ZikirItem(
-            id = "qiyam_42_seg08_hizb_al_akbar",
-            judul = "Hizb al-Akbar (8/10)",
-            arab = "(3x) اللَّهُمَّ زِدْنَا وَلَا تَنْقُصْنَا وَأَكْرِمْنَا وَلَا تُهِنَّا وَأَعْطِنَا وَلَا تَحْرِمْنَا وَآثِرْنَا وَلَا تُؤْثِرْ عَلَيْنَا وَأَرْضِنَا وَارْضَ عَنَّا",
-            latin = null,
-            indo = "Ya Allah, tambahkanlah (nikmat) bagi kami dan jangan Engkau kurangi, muliakanlah kami dan jangan hinakan, berilah kami dan jangan larang, utamakanlah kami dan jangan utamakan orang lain atas kami, buatlah kami ridha dan ridhailah kami.",
-            jumlah = 3,
-        ),
-        ZikirItem(
-            id = "qiyam_42_seg09_hizb_al_akbar",
-            judul = "Hizb al-Akbar (9/10)",
-            arab = "سَالِمِينَ غَانِمِينَ مُسْتَبْشِرِينَ مَجْبُورِينَ مَلْحُوظِينَ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ",
-            latin = null,
-            indo = "(Semoga kami menjadi orang-orang yang) selamat, beruntung, bergembira, tercukupi kebutuhannya, dan senantiasa dalam pandangan rahmat-Mu, wahai Yang Maha Penyayang di antara para penyayang.",
-            jumlah = null,
-        ),
-        ZikirItem(
-            id = "qiyam_42_seg10_hizb_al_akbar",
-            judul = "Hizb al-Akbar (10/10)",
-            arab = "اللَّهُمَّ ارْزُقْ لِإِخْوَانِنَا الدُّعَاةِ الْغَائِبِينَ عَنَّا الْكَفَافَ وَالْعَفَافَ وَالْغِنَى، اللَّهُمَّ جَمِّلْنَا وَإِيَّاهُمْ بِالْعَافِيَةِ وَالسَّلَامَةِ وَحَقِّقْنَا وَإِيَّاهُمْ بِالتَّقْوَى وَالِاسْتِقَامَةِ وَأَعِذْنَا وَإِيَّاهُمْ مِنْ مُوجِبَاتِ النَّدَامَةِ، اللَّهُمَّ يَسِّرْ لَنَا وَلَهُمْ كُلَّ عَسِيرٍ مِنْ أُمُورِ الدَّعْوَةِ إِلَى سَبِيلِكَ بِحِفْظِكَ وَأَمَانِكَ وَعِيَاذِكَ وَجِوَارِكَ مِنْ كُلِّ شَيْطَانٍ مَرِيدٍ وَجَبَّارٍ عَنِيدٍ وَذِي عَيْنٍ وَذِي بَغْيٍ وَذِي سِحْرٍ وَمِنْ شَرِّ كُلِّ ذِي شَرٍّ إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
-            latin = null,
-            indo = "Ya Allah, berilah rezeki yang cukup, kesucian diri, dan kekayaan bagi saudara-saudara kami para da'i yang jauh dari kami. Ya Allah, hiasilah kami dan mereka dengan kesehatan dan keselamatan, wujudkanlah kami dan mereka dengan ketakwaan dan istikamah, lindungilah kami dan mereka dari sebab-sebab penyesalan. Ya Allah, mudahkanlah bagi kami dan mereka segala kesulitan dalam urusan dakwah di jalan-Mu, dengan penjagaan, keamanan, perlindungan, dan naungan-Mu dari setiap setan yang durhaka, orang zalim yang keras kepala, orang yang dengki, orang yang berbuat aniaya, tukang sihir, dan dari kejahatan siapa pun yang jahat; sesungguhnya Engkau Mahakuasa atas segala sesuatu. (Bagian penutup hizib ini mengulang bacaan yang sama dengan Dzikir Jama'i nomor 13, 14, 16, 17, 18, dan 19 - lihat kategori \"Dzikir Jama'i\" untuk teks lengkapnya, tidak diduplikasi di sini. Satu frasa berbahasa daerah yang juga muncul di sana sengaja tidak disertakan karena belum bisa diverifikasi artinya - PERLU VERIFIKASI MANUAL.)",
-            jumlah = null,
+            sumber = "HR. Bukhari no. 3477 & Muslim no. 1792 — sabda Nabi ﷺ menirukan seorang nabi terdahulu yang dilukai kaumnya. Bilangan 7x di sini: Susunan wirid At-Tawajjuhat (Hidayatullah), bukan bilangan yang ditetapkan Nabi صلى الله عليه وسلم.",
         ),
 )

@@ -1,6 +1,7 @@
 package info.smaalbayan.zikir.ui
 
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
@@ -11,21 +12,31 @@ import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.automirrored.outlined.HelpOutline
 import androidx.compose.material.icons.filled.Check
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
@@ -206,11 +217,28 @@ fun ZikirContentBlock(
     showIndo: Boolean,
     modifier: Modifier = Modifier,
 ) {
+    var sumberTampil by remember(item.id) { mutableStateOf(false) }
+
     Column(
         modifier = modifier.fillMaxWidth(),
-        verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(16.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
         Text(text = item.judul, style = MaterialTheme.typography.headlineSmall)
+        // Tanda tanya kecil tepat di atas teks zikir: sumber sengaja tidak ditampilkan
+        // langsung supaya halaman zikir tetap bersih, tapi tetap sekali ketuk dari sini.
+        Row(modifier = Modifier.fillMaxWidth().height(SUMBER_ICON_TAP)) {
+            IconButton(
+                onClick = { sumberTampil = true },
+                modifier = Modifier.size(SUMBER_ICON_TAP),
+            ) {
+                Icon(
+                    imageVector = Icons.AutoMirrored.Outlined.HelpOutline,
+                    contentDescription = "Lihat sumber zikir",
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.size(SUMBER_ICON_SIZE),
+                )
+            }
+        }
         if (showArab) {
             Text(
                 text = item.arab,
@@ -233,4 +261,35 @@ fun ZikirContentBlock(
             )
         }
     }
+
+    if (sumberTampil) {
+        SumberDialog(item = item, onDismiss = { sumberTampil = false })
+    }
+}
+
+private val SUMBER_ICON_TAP = 24.dp
+private val SUMBER_ICON_SIZE = 18.dp
+
+/** Modal rujukan satu item zikir - dibuka lewat ikon tanda tanya di atas teksnya. */
+@Composable
+private fun SumberDialog(item: ZikirItem, onDismiss: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(text = "Sumber") },
+        text = {
+            Column(
+                modifier = Modifier.verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Text(text = item.judul, style = MaterialTheme.typography.titleSmall)
+                Text(
+                    text = item.sumber ?: "Rujukan untuk item ini belum dicantumkan.",
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) { Text(text = "Tutup") }
+        },
+    )
 }

@@ -5,20 +5,22 @@ import androidx.compose.material.icons.automirrored.filled.CompareArrows
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.Bedtime
 import androidx.compose.material.icons.filled.FormatListNumbered
-import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.NightsStay
 import androidx.compose.material.icons.filled.RecordVoiceOver
 import androidx.compose.material.icons.filled.SelfImprovement
-import androidx.compose.material.icons.filled.WbCloudy
 import androidx.compose.material.icons.filled.WbSunny
 import androidx.compose.material.icons.filled.WbTwilight
 
 /**
- * Konten dzikir aplikasi. Isi dari kitab At-Tawajjuhat (Hidayatullah), diriset & diverifikasi
- * di TAWAJJUHAT_KONTEN.md sebelum diimpor ke sini - baca file itu untuk sumber, status
- * verifikasi tiap item, dan daftar bagian yang sengaja belum disertakan (mis. Hizb al-Bahr,
- * Hizb al-Sakran, Hizb al-Akbar, Maghrib/Isya, dan satu frasa di Dzikir Jama'i yang belum
- * terverifikasi).
+ * Konten dzikir aplikasi. Rangka awalnya dari kitab At-Tawajjuhat (Hidayatullah), diriset di
+ * TAWAJJUHAT_KONTEN.md, lalu diperkaya dari Hishnul Muslim, Al-Adzkar An-Nawawi, dan
+ * Kutubus-Sittah. Setiap item wajib mengisi field `sumber`; isinya tampil lewat ikon tanda
+ * tanya di layar detail. Rekap sumber per item: SUMBER_TAMBAHAN.md.
+ *
+ * 2026-09-08, atas permintaan pengguna, bagian tanpa riwayat dari Nabi dihapus: kategori
+ * setelah shalat per-waktu (Fajar/Shubuh/Dhuha/Zhuhur/Ashar termasuk Hizb al-Bahr), Hizb
+ * al-Sakran & Hizb al-Akbar di Qiyamullail, seluruh golongan Dzikir Jama'i, dan do'a Dhuha
+ * masyhur. Item bersanad dari kategori Shubuh dipindahkan ke Setelah Shalat Fardhu.
  */
 object ZikirData {
 
@@ -44,93 +46,14 @@ object ZikirData {
         ),
         ZikirGolongan(
             id = "doa_setelah_shalat_golongan",
-            nama = "Do'a & Wirid Setelah Shalat",
+            nama = "Dzikir Setelah Shalat Fardhu",
             icon = Icons.AutoMirrored.Filled.MenuBook,
             kategoriList = listOf(
                 ZikirKategori(
                     id = "setelah_shalat",
                     nama = "Setelah Shalat Fardhu",
                     icon = Icons.Filled.SelfImprovement,
-                    items = listOf(
-                        ZikirItem(
-                            id = "istighfar",
-                            judul = "Istighfar",
-                            arab = "أَسْتَغْفِرُ اللّٰهَ",
-                            latin = "Astagfirullāh",
-                            indo = "Aku memohon ampun kepada Allah",
-                            jumlah = 3,
-                        ),
-                        ZikirItem(
-                            id = "doa_salam",
-                            judul = "Doa Setelah Salam",
-                            arab = "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
-                            latin = "Allāhumma antas-salām, wa minkas-salām, tabārakta yā dzal-jalāli wal-ikrām",
-                            indo = "Ya Allah, Engkaulah As-Salam (Yang Maha Sejahtera), dan dari-Mu kesejahteraan itu berasal. Maha Berkah Engkau, wahai Pemilik keagungan dan kemuliaan.",
-                            jumlah = null,
-                        ),
-                        ZikirItem(
-                            id = "subhanallah",
-                            judul = "Subhanallah",
-                            arab = "سُبْحَانَ اللّٰهِ",
-                            latin = "Subḥānallāh",
-                            indo = "Maha Suci Allah",
-                            jumlah = 33,
-                        ),
-                        ZikirItem(
-                            id = "alhamdulillah",
-                            judul = "Alhamdulillah",
-                            arab = "الْحَمْدُ لِلّٰهِ",
-                            latin = "Alḥamdulillāh",
-                            indo = "Segala puji bagi Allah",
-                            jumlah = 33,
-                        ),
-                        ZikirItem(
-                            id = "allahu_akbar",
-                            judul = "Allahu Akbar",
-                            arab = "اللّٰهُ أَكْبَرُ",
-                            latin = "Allāhu Akbar",
-                            indo = "Allah Maha Besar",
-                            jumlah = 34,
-                        ),
-                        ZikirItem(
-                            id = "penutup_tahlil",
-                            judul = "Penutup (Tahlil)",
-                            arab = "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
-                            latin = "Lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamdu wa huwa 'alā kulli syai'in qadīr",
-                            indo = "Tidak ada Tuhan yang berhak disembah selain Allah, satu-satunya, tidak ada sekutu bagi-Nya. Bagi-Nya kerajaan dan bagi-Nya pujian, dan Dia Maha Kuasa atas segala sesuatu.",
-                            jumlah = 1,
-                        ),
-                    ),
-                ),
-                ZikirKategori(
-                    id = "setelah_shalat_fajar",
-                    nama = "Setelah Shalat Fajar",
-                    icon = Icons.Filled.WbTwilight,
-                    items = setelahShalatFajarItems,
-                ),
-                ZikirKategori(
-                    id = "setelah_shalat_shubuh",
-                    nama = "Setelah Shalat Shubuh",
-                    icon = Icons.Filled.WbTwilight,
-                    items = setelahShalatShubuhItems,
-                ),
-                ZikirKategori(
-                    id = "setelah_shalat_dhuha",
-                    nama = "Setelah Shalat Dhuha",
-                    icon = Icons.Filled.WbSunny,
-                    items = setelahShalatDhuhaItems,
-                ),
-                ZikirKategori(
-                    id = "wirid_tambahan_zhuhur",
-                    nama = "Wirid Tambahan Zhuhur",
-                    icon = Icons.Filled.WbSunny,
-                    items = wiridTambahanZhuhurItems,
-                ),
-                ZikirKategori(
-                    id = "setelah_shalat_ashar",
-                    nama = "Setelah Shalat Ashar",
-                    icon = Icons.Filled.WbCloudy,
-                    items = setelahShalatAsharItems,
+                    items = setelahShalatFardhuItems,
                 ),
             ),
         ),
@@ -144,19 +67,6 @@ object ZikirData {
                     nama = "Qiyamullail / Tahajud",
                     icon = Icons.Filled.Bedtime,
                     items = qiyamullailTahajudItems,
-                ),
-            ),
-        ),
-        ZikirGolongan(
-            id = "jamai_golongan",
-            nama = "Dzikir Jama'i",
-            icon = Icons.Filled.Groups,
-            kategoriList = listOf(
-                ZikirKategori(
-                    id = "dzikir_jamai",
-                    nama = "Dzikir Jama'i",
-                    icon = Icons.Filled.Groups,
-                    items = dzikirJamaiItems,
                 ),
             ),
         ),

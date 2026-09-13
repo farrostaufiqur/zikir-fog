@@ -11,6 +11,10 @@ data class ZikirItem(
     val latin: String?,
     val indo: String,
     val jumlah: Int? = null,
+    // Rujukan hadits/kitab untuk item yang diambil dari luar At-Tawajjuhat (Hisnul Muslim,
+    // Al-Adzkar An-Nawawi, Kutubus-Sittah). Null untuk item Tawajjuhat - sumbernya sudah
+    // dicatat di TAWAJJUHAT_KONTEN.md, tidak diulang per item.
+    val sumber: String? = null,
 )
 
 /** Kategori berisi daftar zikir individual - level ke-3 (setelah golongan & jenis). */

@@ -2,7 +2,8 @@ package info.smaalbayan.zikir.data
 
 /**
  * Rangkaian bacaan di dalam gerakan sholat, Takbiratul Ihram s.d. Salam - lihat
- * DRAF_BACAAN_SHALAT.md untuk sumber tiap item.
+ * DRAF_BACAAN_SHALAT.md untuk sumber tiap item. Rangkaian ini sengaja tidak ditambahi -
+ * varian riwayat lain ditaruh di variasiTambahanShalatItems (lihat SUMBER_TAMBAHAN.md).
  */
 internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
         ZikirItem(
@@ -12,6 +13,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Allahu Akbar.",
             indo = "Allah Mahabesar. (diucapkan sambil mengangkat kedua tangan, mengawali sholat)",
             jumlah = null,
+            sumber = "HR. Bukhari no. 789 & Muslim no. 390 — shalat dibuka dengan takbir sambil mengangkat kedua tangan.",
         ),
         ZikirItem(
             id = "shalat_02_doa_iftitah",
@@ -20,6 +22,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Allahumma ba'id baini wa baina khathayaya kama ba'adta bainal-masyriqi wal-maghrib. Allahumma naqqini min khathayaya kama yunaqqats-tsaubul-abyadhu minad-danas. Allahummaghsilni min khathayaya bits-tsalji wal-ma'i wal-barad.",
             indo = "Ya Allah, jauhkanlah antara aku dan kesalahan-kesalahanku sebagaimana Engkau menjauhkan antara timur dan barat. Ya Allah, sucikanlah aku dari kesalahan-kesalahanku sebagaimana kain putih disucikan dari kotoran. Ya Allah, bersihkanlah aku dari kesalahan-kesalahanku dengan salju, air, dan embun beku.",
             jumlah = null,
+            sumber = "HR. Bukhari no. 744 & Muslim no. 598 — dari Abu Hurairah; dibaca Nabi ﷺ setelah takbiratul ihram sebelum membaca Al-Fatihah.",
         ),
         ZikirItem(
             id = "shalat_03_taawwudz",
@@ -28,6 +31,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "A'udzu billahi minasy-syaithanir-rajim",
             indo = "Aku berlindung kepada Allah dari godaan setan yang terkutuk.",
             jumlah = null,
+            sumber = "QS. An-Nahl 98. HR. Abu Dawud no. 775 — dibaca sebelum membaca Al-Fatihah.",
         ),
         ZikirItem(
             id = "shalat_04_al_fatihah",
@@ -36,6 +40,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Bismillahir-rahmanir-rahim. Al-hamdu lillahi rabbil-'alamin. Ar-rahmanir-rahim. Maliki yaumid-din. Iyyaka na'budu wa iyyaka nasta'in. Ihdinash-shiratal-mustaqim. Shiratal-ladzina an'amta 'alaihim ghairil-maghdhubi 'alaihim wa ladh-dhallin.",
             indo = "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah, Tuhan semesta alam. Yang Maha Pengasih lagi Maha Penyayang. Pemilik hari pembalasan. Hanya kepada-Mu kami menyembah dan hanya kepada-Mu kami mohon pertolongan. Tunjukilah kami jalan yang lurus. (Yaitu) jalan orang-orang yang telah Engkau beri nikmat, bukan jalan mereka yang dimurkai dan bukan pula jalan mereka yang sesat.",
             jumlah = 1,
+            sumber = "QS. Al-Fatihah. HR. Bukhari no. 756 & Muslim no. 394 — tidak sah shalat seseorang yang tidak membaca Al-Fatihah.",
         ),
         ZikirItem(
             id = "shalat_05_takbir_ruku",
@@ -44,6 +49,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Allahu Akbar.",
             indo = "Allah Mahabesar. (sambil turun ke posisi ruku')",
             jumlah = null,
+            sumber = "HR. Bukhari no. 789 — Nabi ﷺ bertakbir pada setiap gerakan turun dan bangkit.",
         ),
         ZikirItem(
             id = "shalat_06_doa_ruku",
@@ -52,6 +58,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Subhana rabbiyal 'azhimi wa bihamdih.",
             indo = "Mahasuci Tuhanku Yang Mahaagung, dan aku memuji-Nya.",
             jumlah = 3,
+            sumber = "HR. Abu Dawud no. 870, Tirmidzi no. 262 & Ibnu Majah no. 887 — dibaca 3x dalam ruku'.",
         ),
         ZikirItem(
             id = "shalat_07a_itidal_samiallahu",
@@ -60,6 +67,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Sami'allahu liman hamidah.",
             indo = "Allah mendengar orang yang memuji-Nya. (diucapkan sambil bangkit dari ruku')",
             jumlah = null,
+            sumber = "HR. Bukhari no. 789 & Muslim no. 392 — diucapkan imam dan orang yang shalat sendiri saat bangkit dari ruku'.",
         ),
         ZikirItem(
             id = "shalat_07b_itidal_rabbana",
@@ -68,6 +76,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Rabbana wa lakal-hamdu mil'as-samawati wa mil'al-ardhi wa mil'a ma syi'ta min syai'im ba'du.",
             indo = "Ya Tuhan kami, bagi-Mu segala puji, sepenuh langit dan sepenuh bumi, dan sepenuh apa yang Engkau kehendaki setelah itu. (diucapkan setelah berdiri tegak/i'tidal sempurna)",
             jumlah = null,
+            sumber = "HR. Muslim no. 476 — dari Abu Sa'id al-Khudri; dibaca setelah berdiri tegak sempurna.",
         ),
         ZikirItem(
             id = "shalat_08_takbir_sujud",
@@ -76,6 +85,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Allahu Akbar.",
             indo = "Allah Mahabesar. (sambil turun sujud)",
             jumlah = null,
+            sumber = "HR. Bukhari no. 789 — takbir mengiringi turunnya badan ke sujud.",
         ),
         ZikirItem(
             id = "shalat_09_doa_sujud",
@@ -84,6 +94,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Subhana rabbiyal a'la wa bihamdih.",
             indo = "Mahasuci Tuhanku Yang Mahatinggi, dan aku memuji-Nya.",
             jumlah = 3,
+            sumber = "HR. Abu Dawud no. 870, Tirmidzi no. 261 & Ibnu Majah no. 887 — dibaca 3x dalam sujud.",
         ),
         ZikirItem(
             id = "shalat_10_duduk_antara_sujud",
@@ -92,6 +103,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Rabbighfirli, warhamni, wajburni, warfa'ni, warzuqni, wahdini, wa'afini, wa'fu 'anni.",
             indo = "Ya Tuhanku, ampunilah aku, sayangilah aku, cukupilah (tutuplah) kekuranganku, angkatlah derajatku, berilah aku rezeki, berilah aku petunjuk, sehatkanlah aku, dan maafkanlah aku.",
             jumlah = null,
+            sumber = "HR. Abu Dawud no. 850, Tirmidzi no. 284 & Ibnu Majah no. 898 — dari Ibnu Abbas.",
         ),
         ZikirItem(
             id = "shalat_11_sujud_kedua",
@@ -100,6 +112,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Subhana rabbiyal a'la wa bihamdih.",
             indo = "Mahasuci Tuhanku Yang Mahatinggi, dan aku memuji-Nya.",
             jumlah = 3,
+            sumber = "HR. Abu Dawud no. 870 — bacaan sujud kedua sama dengan sujud pertama.",
         ),
         ZikirItem(
             id = "shalat_12_tasyahud_awal",
@@ -108,6 +121,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Attahiyyatul mubarakatush-shalawatuth-thayyibatu lillah, assalamu 'alaika ayyuhan-nabiyyu wa rahmatullahi wa barakatuh, assalamu 'alaina wa 'ala 'ibadillahish-shalihin, asyhadu alla ilaha illallah wa asyhadu anna Muhammadar-rasulullah.",
             indo = "Segala penghormatan, keberkahan, rahmat, dan kebaikan adalah milik Allah. Semoga kesejahteraan, rahmat, dan berkah Allah tercurah kepadamu wahai Nabi. Semoga kesejahteraan tercurah kepada kami dan kepada hamba-hamba Allah yang saleh. Aku bersaksi tiada Tuhan selain Allah, dan aku bersaksi bahwa Muhammad adalah utusan Allah.",
             jumlah = null,
+            sumber = "HR. Muslim no. 403 — riwayat Ibnu Abbas; dibaca pada duduk tasyahud pertama.",
         ),
         ZikirItem(
             id = "shalat_13_tasyahud_akhir",
@@ -116,6 +130,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Attahiyyatul mubarakatush-shalawatuth-thayyibatu lillah, assalamu 'alaika ayyuhan-nabiyyu wa rahmatullahi wa barakatuh, assalamu 'alaina wa 'ala 'ibadillahish-shalihin, asyhadu alla ilaha illallah wa asyhadu anna Muhammadar-rasulullah. Allahumma shalli 'ala Muhammad wa 'ala ali Muhammad kama shallaita 'ala Ibrahim wa 'ala ali Ibrahim innaka hamidum majid.",
             indo = "Segala penghormatan, keberkahan, rahmat, dan kebaikan adalah milik Allah. Semoga kesejahteraan, rahmat, dan berkah Allah tercurah kepadamu wahai Nabi. Semoga kesejahteraan tercurah kepada kami dan kepada hamba-hamba Allah yang saleh. Aku bersaksi tiada Tuhan selain Allah, dan aku bersaksi bahwa Muhammad adalah utusan Allah. Kemudian membaca Shalawat Ibrahimiyah: Ya Allah, limpahkanlah shalawat kepada Muhammad dan keluarga Muhammad, sebagaimana Engkau telah melimpahkan shalawat kepada Ibrahim dan keluarga Ibrahim. Sesungguhnya Engkau Maha Terpuji lagi Maha Mulia.",
             jumlah = null,
+            sumber = "Tasyahud: HR. Muslim no. 403 (riwayat Ibnu Abbas). Shalawat Ibrahimiyah: HR. Bukhari no. 3370 & Muslim no. 406 — jawaban Nabi ﷺ atas pertanyaan cara bershalawat kepada beliau.",
         ),
         ZikirItem(
             id = "shalat_14_doa_sebelum_salam",
@@ -124,6 +139,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Allahumma inni a'udzu bika min 'adzabi jahannam, wa min 'adzabil-qabri, wa min fitnatil-mahya wal-mamati, wa min syarri fitnatil-masihid-dajjal.",
             indo = "Ya Allah, sesungguhnya aku berlindung kepada-Mu dari azab Jahannam, dari azab kubur, dari fitnah kehidupan dan kematian, dan dari keburukan fitnah Al-Masih Dajjal.",
             jumlah = null,
+            sumber = "HR. Bukhari no. 1377 & Muslim no. 588 — Nabi ﷺ memerintahkan berlindung dari empat perkara ini sebelum salam.",
         ),
         ZikirItem(
             id = "shalat_15_salam",
@@ -132,6 +148,7 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
             latin = "Assalamu 'alaikum wa rahmatullah.",
             indo = "Semoga keselamatan dan rahmat Allah tercurah atas kalian. (diucapkan 2x: menoleh ke kanan, lalu ke kiri, menutup sholat)",
             jumlah = null,
+            sumber = "HR. Muslim no. 582 & Abu Dawud no. 996 — salam ke kanan lalu ke kiri sebagai penutup shalat.",
         ),
 )
 
@@ -141,12 +158,67 @@ internal val rangkaianBacaanShalatItems: List<ZikirItem> = listOf(
  */
 internal val variasiTambahanShalatItems: List<ZikirItem> = listOf(
         ZikirItem(
-            id = "shalat_v1_qunut_subuh",
-            judul = "Qunut Subuh",
-            arab = "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ، فَلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ، وَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ",
-            latin = "Allahummahdini fiman hadait, wa 'afini fiman 'afait, wa tawallani fiman tawallait, wa barik li fima a'thait, wa qini syarra ma qadhait, fa innaka taqdhi wa la yuqdha 'alaik, wa innahu la yazillu man walait, wa la ya'izzu man 'adait, tabarakta rabbana wa ta'alait, fa lakal hamdu 'ala ma qadhait, wa astaghfiruka wa atubu ilaik, wa shallallahu 'ala sayyidina Muhammadin nabiyyil ummiyyi wa 'ala alihi wa shahbihi wa sallam.",
-            indo = "Ya Allah, tunjukilah aku sebagaimana orang yang telah Engkau tunjuki. Selamatkanlah aku sebagaimana orang yang telah Engkau selamatkan. Peliharalah aku sebagaimana orang yang telah Engkau pelihara. Berkahilah untukku apa yang telah Engkau berikan. Peliharalah aku dari keburukan yang telah Engkau tetapkan. Sesungguhnya Engkaulah yang menetapkan dan tidak ada yang menetapkan atas-Mu. Sesungguhnya tidak akan hina orang yang Engkau berikan wala (pertolongan/perwalian), dan tidak akan mulia orang yang Engkau musuhi. Mahaberkah Engkau, wahai Tuhan kami, dan Mahatinggi Engkau. Maka bagi-Mu segala puji atas apa yang telah Engkau tetapkan. Aku memohon ampun dan bertobat kepada-Mu. Semoga Allah melimpahkan shalawat kepada junjungan kami Muhammad, Nabi yang ummi, beserta keluarga dan sahabatnya.",
-            jumlah = 1,
+            id = "shalat_v3_iftitah_subhanaka",
+            judul = "Iftitah — Varian Subhanakallahumma",
+            arab = "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَىٰ جَدُّكَ، وَلَا إِلَٰهَ غَيْرُكَ",
+            latin = "Subhanakallahumma wa bihamdika, wa tabarakasmuka, wa ta'ala jadduka, wa la ilaha ghairuk.",
+            indo = "Mahasuci Engkau ya Allah, dan dengan memuji-Mu. Mahaberkah nama-Mu, Mahatinggi keagungan-Mu, dan tiada Tuhan selain Engkau.",
+            jumlah = null,
+            sumber = "HR. Abu Dawud no. 775, Tirmidzi no. 243 & Ibnu Majah no. 806 — dari 'Aisyah & Abu Sa'id; varian do'a iftitah.",
+        ),
+        ZikirItem(
+            id = "shalat_v4_iftitah_wajjahtu",
+            judul = "Iftitah — Varian Wajjahtu Wajhiya",
+            arab = "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا مُسْلِمًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ، إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ، لَا شَرِيكَ لَهُ وَبِذَٰلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ",
+            latin = "Wajjahtu wajhiya lilladzi fatharas-samawati wal-ardha hanifam muslimaw wa ma ana minal-musyrikin, inna shalati wa nusuki wa mahyaya wa mamati lillahi rabbil-'alamin, la syarika lahu wa bidzalika umirtu wa ana minal-muslimin.",
+            indo = "Aku hadapkan wajahku kepada Dzat yang menciptakan langit dan bumi dengan lurus dan berserah diri, dan aku bukan termasuk orang-orang musyrik. Sesungguhnya shalatku, ibadahku, hidupku, dan matiku hanyalah untuk Allah, Tuhan semesta alam. Tiada sekutu bagi-Nya, dan dengan itulah aku diperintahkan, dan aku termasuk orang-orang yang berserah diri.",
+            jumlah = null,
+            sumber = "QS. Al-An'am 79 & 162–163. HR. Muslim no. 771 — dari Ali bin Abi Thalib; do'a iftitah shalat malam Nabi ﷺ.",
+        ),
+        ZikirItem(
+            id = "shalat_v6_ruku_laka_rakatu",
+            judul = "Ruku' — Varian Allahumma Laka Raka'tu",
+            arab = "اللَّهُمَّ لَكَ رَكَعْتُ، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، خَشَعَ لَكَ سَمْعِي وَبَصَرِي وَمُخِّي وَعَظْمِي وَعَصَبِي",
+            latin = "Allahumma laka raka'tu, wa bika amantu, wa laka aslamtu, khasya'a laka sam'i wa bashari wa mukhkhi wa 'azhmi wa 'ashabi.",
+            indo = "Ya Allah, kepada-Mu aku ruku', kepada-Mu aku beriman, kepada-Mu aku berserah diri. Tunduk kepada-Mu pendengaranku, penglihatanku, otakku, tulangku, dan urat sarafku.",
+            jumlah = null,
+            sumber = "HR. Muslim no. 771 — dari Ali bin Abi Thalib; do'a ruku' Nabi ﷺ.",
+        ),
+        ZikirItem(
+            id = "shalat_v5_ruku_subbuhun",
+            judul = "Ruku' & Sujud — Varian Subbuhun Quddusun",
+            arab = "سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلَائِكَةِ وَالرُّوحِ",
+            latin = "Subbuhun quddusun rabbul-mala'ikati war-ruh.",
+            indo = "Mahasuci lagi Mahakudus, Tuhan para malaikat dan Ruh (Jibril). (Dibaca Nabi ﷺ di dalam ruku' dan sujud.)",
+            jumlah = null,
+            sumber = "HR. Muslim no. 487 — dari 'Aisyah; dibaca Nabi ﷺ dalam ruku' dan sujud.",
+        ),
+        ZikirItem(
+            id = "shalat_v7_itidal_ahlats_tsana",
+            judul = "I'tidal — Varian Ahlats-Tsana'i wal-Majd",
+            arab = "رَبَّنَا لَكَ الْحَمْدُ مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ، أَهْلَ الثَّنَاءِ وَالْمَجْدِ، أَحَقُّ مَا قَالَ الْعَبْدُ، وَكُلُّنَا لَكَ عَبْدٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+            latin = "Rabbana lakal-hamdu mil'as-samawati wa mil'al-ardhi wa mil'a ma syi'ta min syai'im ba'du, ahlats-tsana'i wal-majd, ahaqqu ma qalal-'abdu, wa kulluna laka 'abd, allahumma la mani'a lima a'thaita, wa la mu'thiya lima mana'ta, wa la yanfa'u dzal-jaddi minkal-jadd.",
+            indo = "Ya Tuhan kami, bagi-Mu segala puji, sepenuh langit dan sepenuh bumi, dan sepenuh apa yang Engkau kehendaki setelah itu. Wahai Pemilik pujian dan kemuliaan, inilah ucapan paling benar yang diucapkan seorang hamba — dan kami semua adalah hamba-Mu. Ya Allah, tidak ada yang mampu menahan apa yang Engkau berikan, tidak ada yang mampu memberi apa yang Engkau tahan, dan tidak berguna kekayaan seseorang di hadapan-Mu.",
+            jumlah = null,
+            sumber = "HR. Muslim no. 477 — dari Abu Sa'id al-Khudri; bacaan i'tidal yang lebih panjang.",
+        ),
+        ZikirItem(
+            id = "shalat_v8_sujud_laka_sajadtu",
+            judul = "Sujud — Varian Allahumma Laka Sajadtu",
+            arab = "اللَّهُمَّ لَكَ سَجَدْتُ، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ",
+            latin = "Allahumma laka sajadtu, wa bika amantu, wa laka aslamtu, sajada wajhi lilladzi khalaqahu wa shawwarahu, wa syaqqa sam'ahu wa basharahu, tabarakallahu ahsanul-khaliqin.",
+            indo = "Ya Allah, kepada-Mu aku bersujud, kepada-Mu aku beriman, kepada-Mu aku berserah diri. Wajahku bersujud kepada Dzat yang menciptakannya, membentuknya, serta membukakan pendengaran dan penglihatannya. Mahaberkah Allah, sebaik-baik Pencipta.",
+            jumlah = null,
+            sumber = "HR. Muslim no. 771 — dari Ali bin Abi Thalib. Juga dibaca pada sujud tilawah (HR. Tirmidzi no. 580).",
+        ),
+        ZikirItem(
+            id = "shalat_v9_sujud_ighfir_dzanbi",
+            judul = "Sujud — Varian Allahummaghfir li Dzanbi Kullah",
+            arab = "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ",
+            latin = "Allahummaghfir li dzanbi kullah, diqqahu wa jillah, wa awwalahu wa akhirah, wa 'alaniyatahu wa sirrah.",
+            indo = "Ya Allah, ampunilah seluruh dosaku: yang kecil dan yang besar, yang pertama dan yang terakhir, yang terang-terangan dan yang tersembunyi.",
+            jumlah = null,
+            sumber = "HR. Muslim no. 483 — dari Abu Hurairah; do'a sujud Nabi ﷺ.",
         ),
         ZikirItem(
             id = "shalat_v2_tasyahud_ibnu_masud",
@@ -155,5 +227,33 @@ internal val variasiTambahanShalatItems: List<ZikirItem> = listOf(
             latin = "Attahiyyatu lillahi wash-shalawatu wath-thayyibat, assalamu 'alaika ayyuhan-nabiyyu wa rahmatullahi wa barakatuh, assalamu 'alaina wa 'ala 'ibadillahish-shalihin, asyhadu alla ilaha illallah wa asyhadu anna Muhammadan 'abduhu wa rasuluh.",
             indo = "Segala penghormatan bagi Allah, juga shalawat dan segala kebaikan. Semoga kesejahteraan, rahmat, dan berkah Allah tercurah kepadamu wahai Nabi. Semoga kesejahteraan tercurah kepada kami dan kepada hamba-hamba Allah yang saleh. Aku bersaksi tiada Tuhan selain Allah, dan aku bersaksi bahwa Muhammad adalah hamba dan utusan-Nya.",
             jumlah = null,
+            sumber = "HR. Bukhari no. 831 & Muslim no. 402 — riwayat Ibnu Mas'ud, lafal tasyahud yang paling masyhur.",
+        ),
+        ZikirItem(
+            id = "shalat_v10_sebelum_salam_zhalamtu",
+            judul = "Sebelum Salam — Do'a Abu Bakar (Zhalamtu Nafsi)",
+            arab = "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+            latin = "Allahumma inni zhalamtu nafsi zhulman katsiran, wa la yaghfirudz-dzunuba illa anta, faghfir li maghfiratam min 'indika, warhamni, innaka antal-ghafurur-rahim.",
+            indo = "Ya Allah, sesungguhnya aku telah banyak menzalimi diriku sendiri, dan tidak ada yang mengampuni dosa selain Engkau. Maka ampunilah aku dengan ampunan dari sisi-Mu, dan rahmatilah aku. Sesungguhnya Engkau Maha Pengampun lagi Maha Penyayang.",
+            jumlah = null,
+            sumber = "HR. Bukhari no. 834 & Muslim no. 2705 — diajarkan Nabi ﷺ kepada Abu Bakar untuk dibaca di dalam shalat sebelum salam.",
+        ),
+        ZikirItem(
+            id = "shalat_v1_qunut_subuh",
+            judul = "Qunut Subuh",
+            arab = "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ، فَلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ، وَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ",
+            latin = "Allahummahdini fiman hadait, wa 'afini fiman 'afait, wa tawallani fiman tawallait, wa barik li fima a'thait, wa qini syarra ma qadhait, fa innaka taqdhi wa la yuqdha 'alaik, wa innahu la yazillu man walait, wa la ya'izzu man 'adait, tabarakta rabbana wa ta'alait, fa lakal hamdu 'ala ma qadhait, wa astaghfiruka wa atubu ilaik, wa shallallahu 'ala sayyidina Muhammadin nabiyyil ummiyyi wa 'ala alihi wa shahbihi wa sallam.",
+            indo = "Ya Allah, tunjukilah aku sebagaimana orang yang telah Engkau tunjuki. Selamatkanlah aku sebagaimana orang yang telah Engkau selamatkan. Peliharalah aku sebagaimana orang yang telah Engkau pelihara. Berkahilah untukku apa yang telah Engkau berikan. Peliharalah aku dari keburukan yang telah Engkau tetapkan. Sesungguhnya Engkaulah yang menetapkan dan tidak ada yang menetapkan atas-Mu. Sesungguhnya tidak akan hina orang yang Engkau berikan wala (pertolongan/perwalian), dan tidak akan mulia orang yang Engkau musuhi. Mahaberkah Engkau, wahai Tuhan kami, dan Mahatinggi Engkau. Maka bagi-Mu segala puji atas apa yang telah Engkau tetapkan. Aku memohon ampun dan bertobat kepada-Mu. Semoga Allah melimpahkan shalawat kepada junjungan kami Muhammad, Nabi yang ummi, beserta keluarga dan sahabatnya.",
+            jumlah = 1,
+            sumber = "Lafal qunutnya berasal dari HR. Abu Dawud no. 1425, Tirmidzi no. 464 & An-Nasa'i no. 1745 — diajarkan Nabi ﷺ kepada Hasan bin Ali untuk qunut witir. Menjadikannya qunut rutin shalat Subuh adalah pendapat mazhab Syafi'i yang lazim di Indonesia (masalah khilafiyah), bukan perintah langsung dari Nabi ﷺ.",
+        ),
+        ZikirItem(
+            id = "shalat_v11_qunut_witir",
+            judul = "Qunut Witir",
+            arab = "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، إِنَّكَ تَقْضِي وَلَا يُقْضَىٰ عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+            latin = "Allahummahdini fiman hadait, wa 'afini fiman 'afait, wa tawallani fiman tawallait, wa barik li fima a'thait, wa qini syarra ma qadhait, innaka taqdhi wa la yuqdha 'alaik, wa innahu la yazillu man walait, tabarakta rabbana wa ta'alait.",
+            indo = "Ya Allah, tunjukilah aku bersama orang-orang yang Engkau beri petunjuk, selamatkanlah aku bersama orang-orang yang Engkau selamatkan, peliharalah aku bersama orang-orang yang Engkau pelihara, berkahilah apa yang Engkau berikan kepadaku, dan lindungilah aku dari keburukan yang Engkau tetapkan. Sesungguhnya Engkaulah yang menetapkan dan tidak ada yang menetapkan atas-Mu. Sesungguhnya tidak akan hina orang yang Engkau tolong. Mahaberkah Engkau, ya Tuhan kami, dan Mahatinggi Engkau.",
+            jumlah = null,
+            sumber = "HR. Abu Dawud no. 1425, Tirmidzi no. 464 & An-Nasa'i no. 1745 — dari Hasan bin Ali; inilah konteks asli lafal qunut tersebut.",
         ),
 )
