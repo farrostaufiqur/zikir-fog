@@ -1,10 +1,12 @@
 package info.smaalbayan.zikir.ui
 
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.text.style.TextDirection
+import androidx.compose.ui.unit.em
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -51,7 +53,8 @@ fun KategoriCard(nama: String, icon: ImageVector, onClick: () -> Unit) {
     Card(
         modifier = Modifier
             .fillMaxWidth()
-            .aspectRatio(1f)
+            // persegi, tetapi boleh memanjang: huruf besar dulu memotong nama
+            .heightIn(min = 140.dp)
             .clickable(onClick = onClick),
         elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
     ) {
@@ -74,7 +77,7 @@ fun KategoriCard(nama: String, icon: ImageVector, onClick: () -> Unit) {
                 text = nama,
                 style = MaterialTheme.typography.titleMedium,
                 textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-                maxLines = 2,
+                maxLines = 3,
                 overflow = TextOverflow.Ellipsis,
             )
         }
@@ -104,7 +107,8 @@ fun ZikirListRow(item: ZikirItem, onClick: () -> Unit) {
                 )
                 Text(
                     text = item.arab,
-                    style = MaterialTheme.typography.bodyLarge,
+                    style = MaterialTheme.typography.bodyLarge.copy(textDirection = TextDirection.Rtl),
+                    modifier = Modifier.fillMaxWidth(),
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
@@ -123,6 +127,8 @@ fun ZikirListRow(item: ZikirItem, onClick: () -> Unit) {
                     text = "${item.jumlah}x",
                     style = MaterialTheme.typography.labelLarge,
                     color = MaterialTheme.colorScheme.primary,
+                    maxLines = 1,
+                    modifier = Modifier.padding(start = 12.dp),
                 )
             }
         }
@@ -242,8 +248,9 @@ fun ZikirContentBlock(
         if (showArab) {
             Text(
                 text = item.arab,
-                style = MaterialTheme.typography.headlineSmall,
-                textAlign = androidx.compose.ui.text.style.TextAlign.End,
+                // arah paragraf harus kanan-ke-kiri; kalau tidak, tanda baca dan nomor ayat berpindah sisi
+                style = MaterialTheme.typography.headlineSmall.copy(textDirection = TextDirection.Rtl, lineHeight = 1.7.em),
+                textAlign = androidx.compose.ui.text.style.TextAlign.Right,
                 modifier = Modifier.fillMaxWidth(),
             )
         }

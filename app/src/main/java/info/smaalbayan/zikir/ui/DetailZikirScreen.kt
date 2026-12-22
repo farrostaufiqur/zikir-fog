@@ -39,23 +39,18 @@ fun DetailZikirScreen(
         onBack = onBack,
         onSettingsClick = onSettingsClick,
     ) { padding ->
-        Column(modifier = Modifier.padding(padding).fillMaxSize()) {
+        SusunBacaan(padding, bacaan = { m ->
             ZikirContentBlock(
                 item = item,
                 showArab = settings.showArab,
                 showLatin = settings.showLatin,
                 showIndo = settings.showIndo,
-                modifier = Modifier
-                    .weight(1f)
+                modifier = m
                     .verticalScroll(rememberScrollState())
                     .padding(20.dp),
             )
-
-            BoxWithConstraints(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(vertical = 20.dp, horizontal = 12.dp),
-            ) {
+        }, tombol = { m ->
+            BoxWithConstraints(modifier = m) {
                 val navBase = NAV_BUTTON_BASE_SIZE * settings.buttonScale
                 val prevLebar = if (onPrev != null) navBase else 0.dp
                 val nextLebar = if (onNext != null) {
@@ -85,6 +80,6 @@ fun DetailZikirScreen(
                     }
                 }
             }
-        }
+        })
     }
 }

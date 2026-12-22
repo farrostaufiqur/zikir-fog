@@ -35,7 +35,7 @@ class CounterFeedback(context: Context) {
     fun tekanCounter(volume: Float, muted: Boolean) {
         vibrate(VIBRASI_PENDEK_MS)
         if (!muted) {
-            toneGeneratorUntuk(volume).startTone(ToneGenerator.TONE_PROP_BEEP, DURASI_NADA_PENDEK_MS)
+            toneGeneratorUntuk(volume)?.startTone(ToneGenerator.TONE_PROP_BEEP, DURASI_NADA_PENDEK_MS)
         }
     }
 
@@ -43,7 +43,7 @@ class CounterFeedback(context: Context) {
     fun mencapaiNolAtauMinus(volume: Float, muted: Boolean) {
         vibrate(VIBRASI_PANJANG_MS)
         if (!muted) {
-            toneGeneratorUntuk(volume).startTone(ToneGenerator.TONE_CDMA_CONFIRM, DURASI_NADA_SELESAI_MS)
+            toneGeneratorUntuk(volume)?.startTone(ToneGenerator.TONE_CDMA_CONFIRM, DURASI_NADA_SELESAI_MS)
         }
     }
 
@@ -52,14 +52,16 @@ class CounterFeedback(context: Context) {
         toneGenerator = null
     }
 
-    private fun toneGeneratorUntuk(volume: Float): ToneGenerator {
+    /** Null bila sistem kehabisan jalur audio; hitungan tetap jalan tanpa bunyi. */
+    private fun toneGeneratorUntuk(volume: Float): ToneGenerator? {
         val volumePercent = (volume * 100f).roundToInt().coerceIn(0, 100)
         val existing = toneGenerator
         if (existing != null && volumePercent == toneGeneratorVolumePercent) {
             return existing
         }
         existing?.release()
-        return ToneGenerator(AudioManager.STREAM_MUSIC, volumePercent).also {
+        toneGenerator = null
+        return runCatching { ToneGenerator(AudioManager.STREAM_MUSIC, volumePercent) }.getOrNull()?.also {
             toneGenerator = it
             toneGeneratorVolumePercent = volumePercent
         }

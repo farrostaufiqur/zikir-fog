@@ -1,5 +1,7 @@
 package info.smaalbayan.zikir.ui
 
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -53,8 +55,8 @@ fun DetailCounterScreen(
     val item = ZikirData.item(kategoriId, itemId) ?: return
     val context = LocalContext.current
 
-    // Selalu reset ke angka awal setiap layar ini dibuka.
-    var hitungan by remember(itemId) { mutableIntStateOf(item.jumlah ?: 0) }
+    // Mulai dari angka awal setiap layar ini dibuka; tetap tersimpan saat mampir ke Pengaturan atau layar diputar.
+    var hitungan by rememberSaveable(itemId) { mutableIntStateOf(item.jumlah ?: 0) }
     val feedback = remember { CounterFeedback(context) }
     DisposableEffect(Unit) {
         onDispose { feedback.release() }
@@ -66,23 +68,18 @@ fun DetailCounterScreen(
         onBack = onBack,
         onSettingsClick = onSettingsClick,
     ) { padding ->
-        Column(modifier = Modifier.padding(padding).fillMaxSize()) {
+        SusunBacaan(padding, bacaan = { m ->
             ZikirContentBlock(
                 item = item,
                 showArab = settings.showArab,
                 showLatin = settings.showLatin,
                 showIndo = settings.showIndo,
-                modifier = Modifier
-                    .weight(1f)
+                modifier = m
                     .verticalScroll(rememberScrollState())
                     .padding(20.dp),
             )
-
-            BoxWithConstraints(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(vertical = 20.dp, horizontal = 12.dp),
-            ) {
+        }, tombol = { m ->
+            BoxWithConstraints(modifier = m) {
                 val counterBase = COUNTER_BUTTON_BASE_SIZE * settings.buttonScale
                 val navBase = NAV_BUTTON_BASE_SIZE * settings.buttonScale
                 val prevLebar = if (onPrev != null) navBase else 0.dp
@@ -125,7 +122,12 @@ fun DetailCounterScreen(
                     ) {
                         Text(
                             text = "${hitungan}x",
-                            style = MaterialTheme.typography.displaySmall,
+                            maxLines = 1,
+                            softWrap = false,
+                            // angka mengikuti ukuran lingkaran, bukan ukuran teks, supaya "1000x" tidak terpotong
+                            style = MaterialTheme.typography.displaySmall.copy(
+                                fontSize = with(LocalDensity.current) { (counterSize * 1.35f / ("${hitungan}x".length + 1).coerceAtLeast(4)).toSp() },
+                            ),
                             color = MaterialTheme.colorScheme.onPrimary,
                         )
                     }
@@ -137,6 +139,6 @@ fun DetailCounterScreen(
                     }
                 }
             }
-        }
+        })
     }
 }

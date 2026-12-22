@@ -1,5 +1,7 @@
 package info.smaalbayan.zikir.ui
 
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -44,9 +46,9 @@ fun SettingsScreen(
     ) { padding ->
         Column(
             modifier = Modifier
-                .padding(padding)
-                .padding(20.dp)
-                .fillMaxWidth(),
+                .isiLayar(padding)
+                .verticalScroll(rememberScrollState())
+                .padding(20.dp),
         ) {
             Text(text = "Ukuran Teks", style = MaterialTheme.typography.titleMedium)
             Text(

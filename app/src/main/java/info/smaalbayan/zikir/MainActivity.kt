@@ -1,5 +1,10 @@
 package info.smaalbayan.zikir
 
+import android.view.WindowManager
+import android.os.Build
+import android.graphics.Color
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.runtime.SideEffect
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.ComponentActivity
@@ -58,6 +63,13 @@ class MainActivity : ComponentActivity() {
             val scope = rememberCoroutineScope()
             val navController = rememberNavController()
 
+            // Tema diatur di aplikasi, bukan ikut sistem: ikon bilah sistem harus mengikuti pilihan itu.
+            SideEffect {
+                WindowInsetsControllerCompat(window, window.decorView).apply {
+                    isAppearanceLightStatusBars = !settings.darkTheme
+                    isAppearanceLightNavigationBars = !settings.darkTheme
+                }
+            }
             ZikirTheme(darkTheme = settings.darkTheme) {
                 CompositionLocalProvider(
                     LocalDensity provides Density(
@@ -66,7 +78,7 @@ class MainActivity : ComponentActivity() {
                     ),
                 ) {
                     Surface(
-                        modifier = Modifier,
+                        modifier = Modifier.fillMaxSize(),
                         color = MaterialTheme.colorScheme.background,
                     ) {
                         NavHost(
@@ -229,6 +241,18 @@ class MainActivity : ComponentActivity() {
     /** Sembunyikan status bar (notifikasi) - tanpa mengubah tombol navigasi sistem. */
     private fun aturFullscreen() {
         WindowCompat.setDecorFitsSystemWindows(window, false)
+        // Android 15+ sudah begini sendiri; di versi lama tanpa ini ada pita hitam di takik kamera dan bilah navigasi.
+        @Suppress("DEPRECATION")
+        window.statusBarColor = Color.TRANSPARENT
+        @Suppress("DEPRECATION")
+        window.navigationBarColor = Color.TRANSPARENT
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+            window.attributes = window.attributes.apply {
+                layoutInDisplayCutoutMode =
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
+                    else WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
+            }
+        }
         val controller = WindowInsetsControllerCompat(window, window.decorView)
         controller.hide(WindowInsetsCompat.Type.statusBars())
         controller.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
