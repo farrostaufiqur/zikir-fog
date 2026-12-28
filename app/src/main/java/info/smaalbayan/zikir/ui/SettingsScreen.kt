@@ -1,5 +1,6 @@
 package info.smaalbayan.zikir.ui
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Column
@@ -7,6 +8,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.automirrored.filled.VolumeOff
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material3.Checkbox
@@ -19,6 +21,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
 import info.smaalbayan.zikir.data.SettingsState
 import kotlin.math.roundToInt
@@ -139,7 +142,35 @@ fun SettingsScreen(
                 onValueChange = onButtonScaleChange,
                 valueRange = 0.5f..1.5f,
             )
+
+            TautanPrivasi()
         }
+    }
+}
+
+/** Tautan kebijakan privasi; Google Play mewajibkannya ada di dalam aplikasi. */
+@Composable
+private fun TautanPrivasi() {
+    val pembuka = LocalUriHandler.current
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(top = 24.dp)
+            // runCatching: perangkat tanpa peramban tidak boleh membuat aplikasi berhenti.
+            .clickable { runCatching { pembuka.openUri("https://fog.tf/privasi/zikir") } }
+            .padding(vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(
+            text = "Kebijakan privasi",
+            style = MaterialTheme.typography.titleMedium,
+            modifier = Modifier.weight(1f),
+        )
+        Icon(
+            imageVector = Icons.AutoMirrored.Filled.OpenInNew,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.primary,
+        )
     }
 }
 

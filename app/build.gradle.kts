@@ -11,12 +11,12 @@ val keystoreProps = Properties().apply { if (keystorePropsFile.exists()) keystor
 
 android {
     namespace = "info.smaalbayan.zikir"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "info.smaalbayan.zikir"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 2
         versionName = "1.1"
     }
